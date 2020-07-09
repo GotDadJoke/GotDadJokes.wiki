@@ -1,3 +1,8 @@
 |Priority | Product Name        | Product Description |
 |:-------:|---------------------|---------------------|
-|    1.   |      |  |
+|    1.   |   Display Random DadJoke   | Application is able to retrieve data (joke) from the API and display joke a joke in the UI. |
+|    2.   |   Search Jokes by Keywords   | Create a search engine that can search the data for jokes containing a certain word. |
+|    3.   |   Rating System   | Add ability to rate jokes |
+|    4.   |   Integrating Filtering   | Add filtering function to quickly filter and find certain jokes |
+|    5.   |   Add About Section  | Used to display information about the application and the development team. |
+|    6.   |   Add Help Page  | Used to display information on how to use the app and FAQs.  |
