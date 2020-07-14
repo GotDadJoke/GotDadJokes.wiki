@@ -1,0 +1,10 @@
+# Wireframe Ideas
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/wireframe/wireframe%201-1.PNG)
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/wireframe/wireframe%201-2.PNG)
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/wireframe/wireframe%201-3.PNG)
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/wireframe/wireframe%201-4.PNG)
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/wireframe/wireframe%202-1.PNG)
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/wireframe/wireframe%202-2.PNG)
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/wireframe/wireframe%202-3.PNG)
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/wireframe/wireframe%202-4.PNG)
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/wireframe/wireframe%203-1.PNG)
