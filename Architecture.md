@@ -1,2 +1,2 @@
 # Architecture
-![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/GotDadJokes-app/documentation/architecture.PNG)
+![Architecture](https://raw.githubusercontent.com/GotDadJoke/GotDadJokes/master/documentation/architecture.PNG)
