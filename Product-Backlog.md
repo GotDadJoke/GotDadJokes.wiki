@@ -1,5 +1,5 @@
 |Priority | Product Name        | Product Description | Completed? |
-|:-------:|---------------------|---------------------|------------|
+|:-------:|---------------------|---------------------|:----------:|
 |    1.   |   Display Random DadJoke   | Application is able to retrieve data (joke) from the API and display joke a joke in the UI. | YES |
 |    2.   |   Search Jokes by Keywords   | Create a search engine that can search the data for jokes containing a certain word. |  |
 |    3.   |   Implement Data Analysis   | Determine positive, natural, and negative sentiment jokes. |  |
